@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TruBase Voice Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div>
+        <h1>TruBase Voice Demo</h1>
+        <p class="subtitle">
+          OpenAI Realtime voice · TruBase assistant
+        </p>
+      </div>
+      <div class="header-actions">
+        <span id="status" class="status status-disconnected">Disconnected</span>
+        <span id="latency" class="latency" title="Time from user stop speaking to first assistant transcript token"
+          >Latency: —</span
+        >
+        <button id="btn-start" type="button">Start</button>
+        <button id="btn-stop" type="button" disabled>Stop</button>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Session controls">
+      <div class="voice-control">
+        <label>
+          Voice
+          <select id="voice-select">
+            <optgroup label="Recommended">
+              <option value="marin" selected>marin</option>
+              <option value="cedar">cedar</option>
+            </optgroup>
+            <optgroup label="All voices">
+              <option value="alloy">alloy</option>
+              <option value="ash">ash</option>
+              <option value="ballad">ballad</option>
+              <option value="coral">coral</option>
+              <option value="echo">echo</option>
+              <option value="sage">sage</option>
+              <option value="shimmer">shimmer</option>
+              <option value="verse">verse</option>
+            </optgroup>
+          </select>
+        </label>
+        <button
+          id="btn-preview-voice"
+          type="button"
+          title='Play "How can I help?" in the selected voice'
+        >
+          Preview
+        </button>
+      </div>
+      <label>
+        Reasoning
+        <select id="reasoning-select">
+          <option value="minimal">minimal</option>
+          <option value="low">low</option>
+          <option value="medium" selected>medium</option>
+          <option value="high">high</option>
+          <option value="xhigh">xhigh</option>
+        </select>
+      </label>
+    </section>
+
+    <main class="panels">
+      <section class="panel transcript-panel">
+        <div class="panel-head">
+          <h2>Transcript</h2>
+        </div>
+        <div id="transcript" class="transcript" aria-live="polite"></div>
+      </section>
+      <section class="panel log-panel">
+        <div class="panel-head">
+          <h2>Event log</h2>
+          <button id="btn-clear-log" type="button">Clear</button>
+        </div>
+        <pre id="event-log" class="event-log"></pre>
+      </section>
+    </main>
+
+    <audio id="remote-audio" autoplay playsinline hidden></audio>
+    <audio id="voice-preview-audio" playsinline hidden></audio>
+
+    <div id="content-modal" class="content-modal" hidden aria-hidden="true">
+      <div class="content-modal-backdrop" data-modal-close></div>
+      <div
+        class="content-modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="content-modal-title"
+      >
+        <header class="content-modal-header">
+          <h2 id="content-modal-title" class="content-modal-title"></h2>
+          <button
+            id="content-modal-close"
+            type="button"
+            class="content-modal-close"
+            aria-label="Close"
+          >
+            ×
+          </button>
+        </header>
+        <div
+          id="content-modal-body"
+          class="content-modal-body"
+          aria-label="Preview content"
+        ></div>
+      </div>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

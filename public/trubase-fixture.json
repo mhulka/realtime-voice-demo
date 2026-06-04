@@ -1,0 +1,98 @@
+{
+  "sites": [
+    {
+      "id": "SITE-2201",
+      "name": "Cedar Ridge",
+      "region": "North Dallas, TX",
+      "status": "Active",
+      "type": "Small cell cluster",
+      "activeJobs": ["TB-1042", "TB-1048"]
+    },
+    {
+      "id": "SITE-1187",
+      "name": "Magnolia Tower",
+      "region": "Houston, TX",
+      "status": "Permitting",
+      "type": "Tower retrofit",
+      "activeJobs": ["TB-1031"]
+    },
+    {
+      "id": "SITE-3304",
+      "name": "Riverfront Hub",
+      "region": "Austin, TX",
+      "status": "Construction",
+      "type": "Fiber backhaul",
+      "activeJobs": ["TB-1055", "TB-1056"]
+    },
+    {
+      "id": "SITE-0092",
+      "name": "Lakewood Industrial",
+      "region": "San Antonio, TX",
+      "status": "On hold",
+      "type": "DAS expansion",
+      "activeJobs": []
+    }
+  ],
+  "jobs": [
+    {
+      "id": "TB-1042",
+      "siteId": "SITE-2201",
+      "siteName": "Cedar Ridge",
+      "title": "Pole mounts and power walk",
+      "status": "In progress",
+      "gc": "Summit Telecom",
+      "crewLead": "Jamie Ortiz",
+      "startDate": "2026-05-12",
+      "targetDate": "2026-06-18",
+      "blockers": ["Permit inspection pending for block 3"]
+    },
+    {
+      "id": "TB-1048",
+      "siteId": "SITE-2201",
+      "siteName": "Cedar Ridge",
+      "title": "Backhaul splice and test",
+      "status": "Scheduled",
+      "gc": "Summit Telecom",
+      "crewLead": "Unassigned",
+      "startDate": "2026-06-20",
+      "targetDate": "2026-07-02",
+      "blockers": []
+    },
+    {
+      "id": "TB-1031",
+      "siteId": "SITE-1187",
+      "siteName": "Magnolia Tower",
+      "title": "Structural assessment",
+      "status": "Waiting on permit",
+      "gc": "Ironclad Rigging",
+      "crewLead": "Morgan Lee",
+      "startDate": "2026-04-01",
+      "targetDate": "2026-05-30",
+      "blockers": ["City structural review", "Landlord access window"]
+    },
+    {
+      "id": "TB-1055",
+      "siteId": "SITE-3304",
+      "siteName": "Riverfront Hub",
+      "title": "Trenching segment A",
+      "status": "In progress",
+      "gc": "BlueLine Civil",
+      "crewLead": "Rosa Navarro",
+      "startDate": "2026-05-20",
+      "targetDate": "2026-06-10",
+      "blockers": []
+    },
+    {
+      "id": "TB-1056",
+      "siteId": "SITE-3304",
+      "siteName": "Riverfront Hub",
+      "title": "Splice vault install",
+      "status": "Not started",
+      "gc": "BlueLine Civil",
+      "crewLead": "Rosa Navarro",
+      "startDate": "2026-06-11",
+      "targetDate": "2026-06-25",
+      "blockers": ["Awaiting segment A completion"]
+    }
+  ]
+}
